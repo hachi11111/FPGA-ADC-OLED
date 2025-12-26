@@ -1,0 +1,44 @@
+# Vivado project files
+*.jou
+*.log
+*.str
+*.xpr
+*.bit
+*.ltx
+*.dcp
+
+# Vivado generated directories
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.gen/
+.Xil/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data files
+*.csv
+
+# Temporary files
+*.tmp
+*.bak
